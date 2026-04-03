@@ -16,7 +16,6 @@
     "psr-4": { "FourPlayers\\Odin\\": "src" }
   },
   "require": {
-    "php": ">=7.2",
-    "paragonie/sodium_compat": "1.*"
+    "php": ">=7.2"
   }
 }
